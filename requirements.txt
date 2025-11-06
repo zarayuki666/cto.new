@@ -1,11 +1,11 @@
-# Core dependencies for Bayesian Network demo
-# Note: The bn_do_intervention.py script uses only built-in Python libraries
-# For full pgmpy functionality, uncomment the following lines:
-# pgmpy
-# networkx
-
-# Dependencies for ZINB simulation
-statsmodels>=0.14
+# Core dependencies for the application
 pandas
 numpy
+statsmodels>=0.14
+pgmpy
+networkx
+plotly
+streamlit
+
+# Optional: for enhanced functionality
 matplotlib
