@@ -9,3 +9,6 @@ statsmodels>=0.14
 pandas
 numpy
 matplotlib
+plotly
+streamlit
+networkx

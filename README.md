@@ -86,3 +86,17 @@ python scripts/zinb_simulation.py --runs 2000 --seed 123 --plot --months 24
 - Intervention vs no-intervention scenario comparison
 - Coefficient summary and in-sample expected counts
 - Optional plot generation
+
+## Streamlit Dashboard
+
+Launch the interactive dashboard, which combines the NB baseline, ZINB simulation, and Bayesian Network do-intervention views:
+
+```bash
+streamlit run app/app.py
+```
+
+The app provides three tabs:
+
+- **NB Baseline** – adjust months 4–6 risk levers and view Negative Binomial expectations.
+- **ZINB** – explore Zero-Inflated Negative Binomial simulations with parenting/peer interventions.
+- **BN do-intervention** – compare baseline vs. evidence-informed causal queries and visualise the network.
